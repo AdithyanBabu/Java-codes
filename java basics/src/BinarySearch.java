@@ -8,19 +8,19 @@ public class BinarySearch {
         System.out.println("Enter the item to be searched");
         int item = sc.nextInt();
         int low = 0;
-        int high = size-1;
-        int mid = (low+high)/2;
+        int high = size - 1;
+        int middle = (low + high) / 2;
 
         while(low <= high){
-            mid = (low+high)/2;
-            if(arr[mid] == item){
+            middle = (low + high) / 2;
+            if(arr[middle] == item){
                 System.out.println("The item found");
                 break;
             }
-            else if (item < arr[mid])
-                high = mid-1;
+            else if (item < arr[middle])
+                high = middle - 1;
             else
-                low = mid+1;
+                low = middle + 1;
         }
 
     }
